@@ -1,0 +1,6 @@
+.env
+raw_data/
+.venv/
+.pytest_cache/
+__pycache__/
+.vscode/
